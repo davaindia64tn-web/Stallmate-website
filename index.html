@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stallmate — Official Staff App for DavaIndia Stall Hub</title>
+  <meta name="description" content="Official Android staff application for DavaIndia Stall Hub. Download Stallmate APK, scan stall QR codes, and manage daily sales entries effortlessly.">
+  <link rel="icon" type="image/png" href="./assets/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="top-bar">
+    <span>DavaIndia Stall Hub Ecosystem</span> • Official Staff Android App (v1.0.0)
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <img src="./assets/logo.png" alt="DavaIndia Stallmate Logo" class="logo-img">
+        <div class="brand-text">
+          <span class="brand-name">Stallmate</span>
+          <span class="brand-tag">DavaIndia Staff</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-item">About</a>
+        <a href="#how-it-works" class="nav-item">How It Works</a>
+        <a href="#data-flow" class="nav-item">Sales Sync</a>
+        <a href="#rules" class="nav-item">Staff Rules</a>
+        <a href="#faq" class="nav-item">FAQ</a>
+        <a href="./downloads/Stallmate.apk" download="Stallmate.apk" class="btn btn-primary btn-sm apk-dl-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download APK
+        </a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="badge-pill">
+          <span class="pulse-dot"></span>
+          Official Staff Application
+        </div>
+        <h1 class="hero-title">Manage Your Stall Sales with <span class="highlight-green">Stallmate</span></h1>
+        <p class="hero-description">
+          Stallmate is the official staff application for DavaIndia Stall Hub. Join your assigned stall via QR code, record daily product sales, and keep your stall owner updated in real time.
+        </p>
+
+        <div class="hero-actions">
+          <a href="./downloads/Stallmate.apk" download="Stallmate.apk" class="btn btn-primary btn-lg apk-dl-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Stallmate APK
+          </a>
+          <a href="#how-it-works" class="btn btn-secondary btn-lg">
+            How It Works
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-icon">🤖</span>
+            <span>Android 7.0+ Supported</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-icon">⚡</span>
+            <span>Real-time Sync</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-icon">🔒</span>
+            <span>Secure Firebase Link</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHONE MOCKUP -->
+      <div class="hero-mockup">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="app-header">
+              <div class="app-brand">
+                <img src="./assets/logo.png" alt="Logo" class="app-mini-logo">
+                <span>Stallmate</span>
+              </div>
+              <span class="online-status">Connected</span>
+            </div>
+
+            <div class="stall-card-hero">
+              <div class="stall-badge">ACTIVE STALL</div>
+              <h4>DavaIndia - Station Road Stall</h4>
+              <p>Stall Code: <strong>STALL-8942</strong></p>
+            </div>
+
+            <div class="quick-stats-hero">
+              <div class="stat-box">
+                <span class="stat-num">48</span>
+                <span class="stat-lbl">Units Sold Today</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num">₹ 14,250</span>
+                <span class="stat-lbl">Total Value</span>
+              </div>
+            </div>
+
+            <div class="sales-list-mock">
+              <div class="mock-item">
+                <div class="mock-info">
+                  <strong>Multivitamin Tablets 30s</strong>
+                  <span>MRP: ₹180.00</span>
+                </div>
+                <div class="mock-qty">Qty: 12</div>
+              </div>
+              <div class="mock-item">
+                <div class="mock-info">
+                  <strong>Ayurvedic Pain Balm 50g</strong>
+                  <span>MRP: ₹95.00</span>
+                </div>
+                <div class="mock-qty">Qty: 20</div>
+              </div>
+            </div>
+
+            <div class="mock-action-btn">
+              <span>Submit Today's Sales</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section" id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-heading">Simple & Efficient</span>
+        <h2 class="section-title">Your Stall. Your Sales. One Simple App.</h2>
+        <p class="section-desc">
+          Stallmate connects floor staff directly with stall owners. Staff members can quickly scan a QR code to join an assigned stall and enter daily sales entries directly from their phones.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="card-icon icon-green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><rect x="7" y="7" width="3" height="3"/><rect x="14" y="7" width="3" height="3"/><rect x="7" y="14" width="3" height="3"/><rect x="14" y="14" width="3" height="3"/></svg>
+          </div>
+          <h3>Instant QR Code Pairing</h3>
+          <p>Scan the QR code displayed on the owner's DavaIndia Stall Hub app to automatically bind your account to the stall.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="card-icon icon-orange">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+          </div>
+          <h3>Quantity-Based Entry</h3>
+          <p>Staff members enter actual units sold. You don't need to calculate prices — the app handles revenue automatically.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="card-icon icon-green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3>Locked Selling Prices</h3>
+          <p>Original product selling prices are set by the stall owner and locked in. Staff focus purely on accurate inventory quantity reporting.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="card-icon icon-orange">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Same-Day Sales Editing</h3>
+          <p>Made a mistake? Edit submitted sales within the permitted same-day window. Previously entered numbers are replaced, not duplicated.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="card-icon icon-green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Direct Cloud Synchronization</h3>
+          <p>Submissions sync seamlessly to Firebase Cloud Firestore, updating the stall owner's revenue and stock figures in real time.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="card-icon icon-orange">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Secure Staff Profiles</h3>
+          <p>Passwordless email authentication ensures safe sign-in. Staff members only access the specific stall assigned to them by the owner.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO GET STARTED (STEP BY STEP) -->
+  <section class="how-section" id="how-it-works">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-heading">Onboarding Guide</span>
+        <h2 class="section-title">How to Get Started in 6 Simple Steps</h2>
+        <p class="section-desc">Follow this visual step-by-step guide to download, pair, and begin submitting daily sales with Stallmate.</p>
+      </div>
+
+      <div class="steps-timeline">
+
+        <!-- STEP 1 -->
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Download & Install Stallmate APK</h3>
+            <p>
+              Click the <strong>Download Stallmate APK</strong> button on this website. Save the APK file to your Android phone, open it, and allow installation from unknown sources if requested by Android settings.
+            </p>
+            <div class="step-tip">
+              <strong>Tip:</strong> Android standard security will ask permission to install APKs downloaded outside Google Play. Tap "Allow from this source".
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Create Your Staff Account</h3>
+            <p>
+              Launch Stallmate. Enter your staff email address to receive a secure sign-in link. Open the link in your email to authenticate, then fill in your staff full name to complete registration.
+            </p>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Join a Stall via QR Code</h3>
+            <p>
+              Ask the stall owner to open their <strong>DavaIndia Stall Hub</strong> app and select the relevant stall. Have the owner display the <strong>"Join as Staff QR Code"</strong>. Open the QR scanner in Stallmate and scan the code.
+            </p>
+            <div class="qr-preview-box">
+              <img src="./assets/stallmate_qr_illustration.png" alt="QR Code Scanning Illustration" class="qr-img">
+              <span>Scanning the Stall Hub QR code instantly validates and links your staff profile to the stall. No manual owner approval is needed.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h3>Access Your Assigned Stall</h3>
+            <p>
+              Once scanned, your assigned stall details (Stall Name, Stall Code, Location, Date Range) appear automatically on your Stallmate home screen.
+            </p>
+          </div>
+        </div>
+
+        <!-- STEP 5 -->
+        <div class="step-card">
+          <div class="step-num">05</div>
+          <div class="step-content">
+            <h3>Enter Daily Sales Quantities</h3>
+            <p>
+              Open the assigned stall, select the current date, and view the list of available products. Enter the exact <strong>quantity sold</strong> for each item and tap Submit.
+            </p>
+            <div class="step-warning">
+              <strong>Important Rule:</strong> Staff enter <em>product quantities only</em>. Total revenue is calculated automatically by the system using the locked selling prices set by the stall owner.
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 6 -->
+        <div class="step-card">
+          <div class="step-num">06</div>
+          <div class="step-content">
+            <h3>Edit Daily Sales (If Needed)</h3>
+            <p>
+              If you entered a wrong number, you can edit your submission within the same day. Entering new quantities <strong>replaces</strong> the previous entry—it does not add extra quantities or duplicate entries.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA FLOW / SYNC SECTION -->
+  <section class="data-flow-section" id="data-flow">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-heading">Real-Time Synchronization</span>
+        <h2 class="section-title">Every Sales Update Reaches the Stall Hub</h2>
+        <p class="section-desc">Understand how your daily sales submissions travel instantly from your phone to the stall owner's dashboard.</p>
+      </div>
+
+      <div class="flow-diagram">
+        <div class="flow-node">
+          <div class="node-badge">1. STAFF APP</div>
+          <h4>Stallmate App</h4>
+          <p>Staff member enters sold product quantities and submits entry.</p>
+        </div>
+
+        <div class="flow-arrow">➔</div>
+
+        <div class="flow-node">
+          <div class="node-badge badge-orange">2. SECURE CLOUD</div>
+          <h4>Firebase Firestore</h4>
+          <p>Quantities are validated, revenue is calculated, and data is stored securely.</p>
+        </div>
+
+        <div class="flow-arrow">➔</div>
+
+        <div class="flow-node">
+          <div class="node-badge">3. OWNER APP</div>
+          <h4>DavaIndia Stall Hub</h4>
+          <p>Owner instantly sees updated daily sales, total revenue, and remaining stock.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAFF RULES SECTION -->
+  <section class="rules-section" id="rules">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-heading">Guidelines</span>
+        <h2 class="section-title">Important Staff Operating Rules</h2>
+        <p class="section-desc">Ensure compliance with DavaIndia stall management policies when using Stallmate.</p>
+      </div>
+
+      <div class="rules-grid">
+        <div class="rule-box">
+          <span class="rule-index">01</span>
+          <p>Access is strictly restricted to your assigned stall.</p>
+        </div>
+        <div class="rule-box">
+          <span class="rule-index">02</span>
+          <p>Always join stalls by scanning the owner's official Stall Hub QR code.</p>
+        </div>
+        <div class="rule-box">
+          <span class="rule-index">03</span>
+          <p>Enter actual product units sold—never guess or inflate figures.</p>
+        </div>
+        <div class="rule-box">
+          <span class="rule-index">04</span>
+          <p>Product selling prices are set by the stall owner and cannot be modified.</p>
+        </div>
+        <div class="rule-box">
+          <span class="rule-index">05</span>
+          <p>Submit daily sales once per operational day.</p>
+        </div>
+        <div class="rule-box">
+          <span class="rule-index">06</span>
+          <p>Edits must be made within the permitted same-day editing window.</p>
+        </div>
+        <div class="rule-box">
+          <span class="rule-index">07</span>
+          <p>Updated submissions replace previous quantities to prevent duplicate counting.</p>
+        </div>
+        <div class="rule-box">
+          <span class="rule-index">08</span>
+          <p>Stallmate functions only within the stall's scheduled operating dates.</p>
+        </div>
+        <div class="rule-box">
+          <span class="rule-index">09</span>
+          <p>Stall owners reserve the right to revoke or disable staff access at any time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="faq-section" id="faq">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-heading">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-accordion">
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is Stallmate?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Stallmate is the official staff mobile application for DavaIndia Stall Hub. It allows floor staff to scan stall QR codes, view assigned products, and submit daily sales quantities directly to the stall owner.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How do I join a stall?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Ask the stall owner to open their DavaIndia Stall Hub app and select the stall. Have the owner show the "Join as Staff QR Code". Open the scanner in Stallmate and scan the QR code to instantly join.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do I need manual approval from the owner after scanning?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No. Scanning the valid QR code automatically validates your staff account against the active stall and pairs you immediately.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I join multiple stalls at the same time?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No. Staff members are assigned to one active stall session at a time to maintain accurate inventory and sales tracking.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I change or discount product selling prices?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No. Selling prices are fixed by the stall owner in the main Stall Hub application. Staff enter product quantities only.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I edit my submitted sales if I made a mistake?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. You can edit your sales entry within the permitted same-day editing period. Updating a sales record replaces the previous entry to prevent double counting.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How does the stall owner see my sales?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sales submitted in Stallmate sync instantly to Firebase Cloud Firestore. The owner sees real-time updates in their Stall Hub app dashboard.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What happens if I enter an incorrect quantity?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Simply open the sales entry screen for today, enter the correct total quantity sold, and tap submit. The system will overwrite the old number and recalculate revenue and stock.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I use Stallmate outside the stall's scheduled dates?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No. Stallmate validates the stall's operating schedule. Sales entry is enabled only within the official active date range of the stall.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What happens if the owner disables my access?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>If the owner revokes your staff access in Stall Hub, Stallmate will log you out safely and prevent further sales entries for that stall.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD SECTION -->
+  <section class="download-section" id="download">
+    <div class="section-container">
+      <div class="download-card">
+        <div class="download-info">
+          <img src="./assets/logo.png" alt="Stallmate Logo" class="dl-logo">
+          <h2>Ready to Get Started?</h2>
+          <p>Download Stallmate and start recording your stall sales today.</p>
+
+          <div class="dl-specs">
+            <div class="spec-pill">
+              <strong>Platform:</strong> Android 7.0+
+            </div>
+            <div class="spec-pill">
+              <strong>Format:</strong> APK
+            </div>
+            <div class="spec-pill">
+              <strong>Version:</strong> v1.0.0
+            </div>
+          </div>
+
+          <a href="./downloads/Stallmate.apk" download="Stallmate.apk" class="btn btn-primary btn-xl apk-dl-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            DOWNLOAD FOR ANDROID (APK)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="f-logo">
+          <img src="./assets/logo.png" alt="DavaIndia Logo">
+          <span>Stallmate</span>
+        </div>
+        <p>Official staff Android application for DavaIndia Stall Hub ecosystem.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#about">About</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#rules">Staff Rules</a>
+        <a href="#faq">FAQ</a>
+        <a href="./downloads/Stallmate.apk" download="Stallmate.apk" class="apk-dl-btn">Download APK</a>
+      </div>
+
+      <div class="footer-copy">
+        <p>© 2026 DavaIndia Stall Hub. All rights reserved.</p>
+        <p class="muted-tag">Designed for DavaIndia Stall Management Network</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST ALERT NOTIFICATION (HANDLES MISSING APK GRACEFULLY) -->
+  <div class="toast-modal" id="toastModal">
+    <div class="toast-content">
+      <div class="toast-icon">ℹ️</div>
+      <div class="toast-text">
+        <strong id="toastTitle">Download Status</strong>
+        <p id="toastMessage">Stallmate APK will be available for download soon.</p>
+      </div>
+      <button class="toast-close" id="toastClose">&times;</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

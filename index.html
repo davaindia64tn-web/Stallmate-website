@@ -436,7 +436,7 @@ img { display: block; max-width: 100%; height: auto; }
         </p>
 
         <div class="hero-actions">
-          <a href="#download" download="Stallmate.apk" class="btn btn-primary btn-lg apk-dl-btn" data-apk-download>
+          <a href="https://github.com/davaindia64tn-web/Stallmate-website/releases/download/v1.0.0/app-release.apk" class="btn btn-primary btn-lg apk-dl-btn" data-apk-download rel="noopener noreferrer">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download Stallmate APK
           </a>
@@ -688,7 +688,7 @@ img { display: block; max-width: 100%; height: auto; }
             </div>
           </div>
 
-          <a href="#download" download="Stallmate.apk" class="btn btn-primary btn-xl apk-dl-btn" data-apk-download>
+          <a href="https://github.com/davaindia64tn-web/Stallmate-website/releases/download/v1.0.0/app-release.apk" class="btn btn-primary btn-xl apk-dl-btn" data-apk-download rel="noopener noreferrer">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             DOWNLOAD FOR ANDROID (APK)
           </a>
@@ -748,7 +748,10 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-apk-download]').forEach((link) => {
     if (apkUrl) {
       link.href = apkUrl;
-      link.setAttribute('download', 'Stallmate.apk');
+      // GitHub is a different origin; let GitHub serve the release asset.
+      // The HTML download attribute is intentionally omitted.
+      link.removeAttribute('download');
+      link.setAttribute('rel', 'noopener noreferrer');
     } else {
       link.href = '#download';
       link.removeAttribute('download');
